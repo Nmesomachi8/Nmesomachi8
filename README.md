@@ -39,8 +39,8 @@ SQL analysis of the data analyst job market: highest-paying remote roles, most i
 
 ## 🎓 Certifications
 
-- **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**
-- **Google Data Analytics Professional Certificate** (Coursera)
+- **Microsoft Certified: Power BI Data Analyst Associate (PL-300)** — [Verify credential](https://learn.microsoft.com/api/credentials/share/en-us/Esther-Odinihu/EC96F8644EEDA945?sharingId=1D267D023509DA2C)
+- **Google Data Analytics Professional Certificate** (Coursera) — [Verify credential](https://coursera.org/verify/professional-cert/3HTAMF927JIL)
 
 ## 🌐 Connect
 
