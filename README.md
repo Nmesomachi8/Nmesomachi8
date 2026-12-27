@@ -2,32 +2,31 @@
 
 **Microsoft Certified: Power BI Data Analyst (PL-300) · Google Data Analytics Certificate**
 
-I turn raw data into decisions. With a background in Biomedical Engineering and certifications in Power BI and data analytics, I build dashboards and analyses that answer real business questions — why customers churn, where profit leaks, which employees are at risk of leaving, and whether a product change actually works.
+I turn raw data into decisions. With a background in Biomedical Engineering and certifications in Power BI and data analytics, I build dashboards and analyses that answer real business questions — why customers churn, where profit leaks, and which employees are at risk of leaving.
 
 🔭 **Open to remote Data Analyst roles**
 
 ## 🛠️ Skills
 
-- **Power BI** — star-schema data modelling, DAX measures, Power Query, interactive dashboards
+- **Power BI** — data modelling (star schema), DAX measures, interactive dashboards, Power Query
 - **SQL (PostgreSQL)** — joins, CTEs, window functions, cohort and retention analysis
-- **Python (building)** — Pandas, NumPy, Matplotlib; A/B test statistics (z-tests, confidence intervals, power) in Jupyter notebooks
+- **Python (building)** — Pandas, NumPy, Matplotlib, Jupyter; A/B-test statistics (z-tests, confidence intervals, power)
 - **Microsoft Excel** — Power Query, Power Pivot, PivotTables, slicers, executive dashboards
 - **Data storytelling** — clear insights and recommendations non-technical stakeholders can act on
 
 ## 📊 Featured Projects
 
 ### [Power BI SaaS Revenue & Customer Retention Dashboard](https://github.com/Nmesomachi8/PowerBI-SaaS-Retention-Dashboard)
-SaaS revenue, churn and retention dashboard built end-to-end: synthetic data → Power Query cleaning → star schema → 25+ DAX measures.
-- MRR waterfall (new, expansion, contraction, churned) with NRR/GRR
-- Cohort retention heatmap and churn analysis by plan and channel
-- LTV:CAC and an at-risk customer save-play list
-- Every headline KPI validated against source data (`validation/kpi-summary.json`)
+Executive Power BI dashboard on synthetic SaaS data: MRR waterfall, churn, cohort retention, NRR/GRR, LTV:CAC and an at-risk save-play list.
+- Star-schema model with 25+ DAX measures and Power Query cleaning of raw tables
+- Headline KPIs independently validated against the source data (see `validation/`)
+- 5 dashboard pages: executive overview, churn, cohort retention, customer risk & LTV, model diagram
 
 ### [Product Funnel & A/B Test Analysis (SQL + Python)](https://github.com/Nmesomachi8/Product-Funnel-AB-Test-Analysis)
-Onboarding funnel diagnostics plus a controlled experiment analysis in SQL and Python (Pandas, Jupyter).
-- Treatment lifted paid conversion **+1.77pp (+21% relative, p = 0.0012)**, 95% CI reported
-- Two-proportion z-test, power/MDE check, and guardrail metrics (refunds, support tickets, revenue per user)
-- Funnel drop-off by channel and device, with a ship / no-ship recommendation
+Onboarding funnel diagnostics and a controlled A/B test, analysed in SQL and Python (Pandas, Jupyter notebook).
+- Treatment lifted paid conversion **+1.77pp (+21% relative, p = 0.0012)** with 95% confidence interval
+- Funnel drop-off by channel/device, power check, and guardrails (refunds, support tickets, revenue per user)
+- Recommendation: ship, with the reasoning documented end to end
 
 ### [SQL Sales Analysis — Customer Segmentation, Cohort & Retention](https://github.com/Nmesomachi8/Sales_Analysis-SQL_Project)
 Analyzed e-commerce customer behaviour with SQL to improve retention and revenue.
