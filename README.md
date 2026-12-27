@@ -2,19 +2,32 @@
 
 **Microsoft Certified: Power BI Data Analyst (PL-300) · Google Data Analytics Certificate**
 
-I turn raw data into decisions. With a background in Biomedical Engineering and certifications in Power BI and data analytics, I build dashboards and analyses that answer real business questions — why customers churn, where profit leaks, and which employees are at risk of leaving.
+I turn raw data into decisions. With a background in Biomedical Engineering and certifications in Power BI and data analytics, I build dashboards and analyses that answer real business questions — why customers churn, where profit leaks, which employees are at risk of leaving, and whether a product change actually works.
 
 🔭 **Open to remote Data Analyst roles**
 
 ## 🛠️ Skills
 
-- **Power BI** — data modelling, DAX measures, interactive dashboards, Power Query
+- **Power BI** — star-schema data modelling, DAX measures, Power Query, interactive dashboards
 - **SQL (PostgreSQL)** — joins, CTEs, window functions, cohort and retention analysis
+- **Python (building)** — Pandas, NumPy, Matplotlib; A/B test statistics (z-tests, confidence intervals, power) in Jupyter notebooks
 - **Microsoft Excel** — Power Query, Power Pivot, PivotTables, slicers, executive dashboards
-- **Python** — Pandas, NumPy, Matplotlib for data manipulation and visualization
 - **Data storytelling** — clear insights and recommendations non-technical stakeholders can act on
 
 ## 📊 Featured Projects
+
+### [Power BI SaaS Revenue & Customer Retention Dashboard](https://github.com/Nmesomachi8/PowerBI-SaaS-Retention-Dashboard)
+SaaS revenue, churn and retention dashboard built end-to-end: synthetic data → Power Query cleaning → star schema → 25+ DAX measures.
+- MRR waterfall (new, expansion, contraction, churned) with NRR/GRR
+- Cohort retention heatmap and churn analysis by plan and channel
+- LTV:CAC and an at-risk customer save-play list
+- Every headline KPI validated against source data (`validation/kpi-summary.json`)
+
+### [Product Funnel & A/B Test Analysis (SQL + Python)](https://github.com/Nmesomachi8/Product-Funnel-AB-Test-Analysis)
+Onboarding funnel diagnostics plus a controlled experiment analysis in SQL and Python (Pandas, Jupyter).
+- Treatment lifted paid conversion **+1.77pp (+21% relative, p = 0.0012)**, 95% CI reported
+- Two-proportion z-test, power/MDE check, and guardrail metrics (refunds, support tickets, revenue per user)
+- Funnel drop-off by channel and device, with a ship / no-ship recommendation
 
 ### [SQL Sales Analysis — Customer Segmentation, Cohort & Retention](https://github.com/Nmesomachi8/Sales_Analysis-SQL_Project)
 Analyzed e-commerce customer behaviour with SQL to improve retention and revenue.
