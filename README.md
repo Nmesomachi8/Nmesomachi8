@@ -1,50 +1,50 @@
-# Hi, I'm Esther Nmesomachukwu Odinihu ✨
+# Esther Nmesomachukwu Odinihu — Data Analyst
 
-Welcome to my GitHub profile!
-I’m a Data Analyst who enjoys exploring data, uncovering patterns, and turning numbers into meaningful stories that drive smarter decisions.
+**Microsoft Certified: Power BI Data Analyst (PL-300) · Google Data Analytics Certificate**
 
-## 🧩 About Me
-I studied Biomedical Engineering, a field that sharpened my analytical thinking and problem-solving mindset. Over time, I discovered how much I love working with data; cleaning it, analyzing it, and finding the why behind every trend.
+I turn raw data into decisions. With a background in Biomedical Engineering and certifications in Power BI and data analytics, I build dashboards and analyses that answer real business questions — why customers churn, where profit leaks, and which employees are at risk of leaving.
 
-Now, I focus on using tools like Excel, SQL, and Power BI to transform raw information into insights that businesses and individuals can actually act on. I’m always learning, improving, and finding better ways to make data speak clearly.
+🔭 **Open to remote Data Analyst roles**
 
-## 💼 What I Do
-I mainly work with:
+## 🛠️ Skills
 
-• Microsoft Excel – Data cleaning, analysis, and building interactive dashboards with Power Query, Power Pivot, and Pivot Tables.
+- **Power BI** — data modelling, DAX measures, interactive dashboards, Power Query
+- **SQL (PostgreSQL)** — joins, CTEs, window functions, cohort and retention analysis
+- **Microsoft Excel** — Power Query, Power Pivot, PivotTables, slicers, executive dashboards
+- **Python** — Pandas, NumPy, Matplotlib for data manipulation and visualization
+- **Data storytelling** — clear insights and recommendations non-technical stakeholders can act on
 
-• SQL – Writing efficient queries to clean, join, and analyze data.
+## 📊 Featured Projects
 
-• Power BI – Designing dashboards that visualize trends and drive smart decisions.
+### [SQL Sales Analysis — Customer Segmentation, Cohort & Retention](https://github.com/Nmesomachi8/Sales_Analysis-SQL_Project)
+Analyzed e-commerce customer behaviour with SQL to improve retention and revenue.
+- Found the top 25% of customers drive **66% of revenue ($135.4M)**
+- Cohort analysis showed revenue per customer declining in 2022–2024 cohorts
+- Identified churn-risk customers from last-purchase patterns, with retention recommendations
 
-• Python (Learning Stage) – Learning data manipulation and visualization using Pandas, NumPy, and Matplotlib.
+### [Superstore Sales Insights Dashboard (Excel)](https://github.com/Nmesomachi8/Superstore-Sales-Dashboard)
+Executive dashboard answering: *"We're selling more — so why are we earning less?"*
+- Showed profit margin falling despite sales growth
+- Found discounts above **15% consistently destroy profit**
+- Flagged loss-making subcategories (Tables, Bookcases, Machines) and high-margin categories being under-marketed
 
-I use data storytelling to communicate insights in simple, visual, and relatable ways.
+### [HR Analytics Dashboard (Excel)](https://github.com/Nmesomachi8/HR-Analytics-Dashboard-)
+Analyzed IBM employee data to uncover the key drivers of attrition and workforce retention.
+- Attrition rate by department, age, income and job satisfaction
+- Identified high-risk employee segments for proactive HR action
+- Interactive dashboard with PivotTables, slicers and Power Query
 
-## 📊 What You’ll Find Here
-On this GitHub, you’ll see:
+### [SQL Data Jobs Analysis](https://github.com/Nmesomachi8/SQL_Data_Job_Analysis_Project)
+SQL analysis of the data analyst job market: highest-paying remote roles, most in-demand skills, and which skills combine high pay with high demand.
 
-• Excel and Power BI dashboards that simplify complex data.
+## 🎓 Certifications
 
-• SQL projects focused on practical problem-solving.
+- **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**
+- **Google Data Analytics Professional Certificate** (Coursera)
 
-• Beginner-friendly Python projects as I learn and grow.
+## 🌐 Connect
 
-• Real examples of how I use data to answer business questions.
+- **LinkedIn:** https://www.linkedin.com/in/esther-odinihu-254719371
+- **GitHub:** https://github.com/Nmesomachi8
 
-## Portfolio Projects
-
-• HR Analytics Project
-
-• SQL Data Jobs Analysis Project
-
-• Sales Dashboard 
-
-• More projects coming soon (Excel, Power BI, SQL, Python).  
-
-## 🌐 Let’s Connect
-I’m always open to collaboration, feedback, and new learning opportunities.
-
-• LinkedIn: [https://www.linkedin.com/in/esther-odinihu-254719371] 
-
-• GitHub: [github.com/Nmesomachi8](https://github.com/Nmesomachi8)
+*Open to remote data analyst opportunities and collaboration.*
